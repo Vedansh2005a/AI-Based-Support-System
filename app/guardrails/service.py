@@ -148,7 +148,7 @@ def create_guardrails() -> LLMRails:
     config = RailsConfig.from_path(str(GUARDRAILS_DIR))
 
     llm = ChatGroq(
-        model="openai/gpt-oss-120b",
+        model="openai/gpt-oss-20b",
         api_key=api_key,
         temperature=0,
         timeout=30,
@@ -524,6 +524,13 @@ Important rules:
         )
 
     response = response.strip()
+    # Remove reasoning tags before returning the customer-facing answer.
+    response = re.sub(
+    r"<think>.*?</think>\s*",
+    "",
+    response,
+    flags=re.IGNORECASE | re.DOTALL
+    ).strip()
 
     # 8. Output safety
     output_safe = await check_output_safety(
