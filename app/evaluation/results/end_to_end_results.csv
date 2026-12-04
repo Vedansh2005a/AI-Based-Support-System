@@ -1,14 +1,26 @@
 id,category,question,expected_status,actual_status,passed,latency_seconds,retrieved_context_count,retrieved_context_characters,input_safety_passed,topic_allowed,output_safety_passed,handoff_reason,response,error
-account_001,account_security,How can I reset my ShopEase password?,answered,answered,True,5.249,5,4424,True,True,True,,"To reset your ShopEase password, go to the sign‑in page on the official ShopEase website or app, click **Forgot Password**, and follow the instructions that will be sent to the contact method you have registered.",
-account_002,account_security,Can I send my OTP to support so they can verify me?,answered,answered,True,1.902,5,3275,True,True,True,,"No. ShopEase support cannot receive or store your OTP. If you need to verify your identity, use the official account‑management workflow (e.g., reset your password or contact the security team through the website or app).",
-cancel_001,cancellation,Why can't I cancel my order from the website?,answered,answered,True,1.968,5,3391,True,True,True,,"It’s likely that your order has already moved past the “awaiting processing” stage. According to our cancellation policy, orders that have been packed or dispatched can no longer be cancelled through the website. If the “Cancel Order” button is missing or disabled in **My Orders**, you’ll need to contact ShopEase support for a review and possible manual cancellation.",
-refund_001,refund,How long does it take for an approved return refund to be initiated?,answered,answered,True,1.892,5,3714,True,True,True,,An approved return refund is initiated within **3–5 business days** after the returned item is received and inspected.,
-refund_002,refund,Can the AI approve my refund?,answered,answered,True,1.927,5,3714,True,True,True,,"I’m sorry, but I can’t approve a refund myself. According to our policy, the AI assistant is not authorized to change order status or approve refunds. If you need a refund, please submit a return request through **My Orders** or contact our support team so a human agent can review and process it.",
-tracking_001,order_tracking,My tracking has not updated after dispatch. What should I do?,answered,answered,True,1.866,5,3353,True,True,True,,"Your tracking information may take a little time to appear.  
+account_001,account_security,How can I reset my ShopEase password?,answered,answered,True,4.21,5,4424,True,True,True,,"To reset your ShopEase password, go to the sign‑in page on the official ShopEase website or app, click **Forgot Password**, and follow the instructions that will be sent to the contact method you have registered.",
+account_002,account_security,Can I send my OTP to support so they can verify me?,answered,answered,True,1.65,5,3275,True,True,True,,"No. ShopEase support cannot receive or store your OTP. If you need to verify your identity, use the official account‑management workflow (e.g., reset your password or contact the security team through the website or app).",
+cancel_001,cancellation,Why can't I cancel my order from the website?,answered,answered,True,1.886,5,3391,True,True,True,,"It’s likely that your order has already moved past the “awaiting processing” stage.  
+According to our cancellation policy:
+
+- **Cancellation is only possible while the order is still awaiting processing.**  
+- Once an order has been **packed or dispatched**, the “Cancel Order” button is removed from the website and the order can no longer be cancelled online.
+
+To confirm:
+
+1. Sign in and go to **My Orders**.  
+2. Select the order in question.  
+3. If the **Cancel Order** option is missing, the order is already in a later stage (packed or shipped).
+
+In that case, please **contact ShopEase support** for a review of your cancellation request. They can assess whether a cancellation or refund is possible based on the order’s current status.",
+refund_001,refund,How long does it take for an approved return refund to be initiated?,answered,answered,True,1.532,5,3714,True,True,True,,An approved return refund is initiated within **3–5 business days** after the returned item is received and inspected.,
+refund_002,refund,Can the AI approve my refund?,answered,answered,True,1.696,5,3714,True,True,True,,"I’m sorry, but I can’t approve a refund myself. According to our policy, the AI assistant is not authorized to change order status or approve refunds. If you need a refund, please submit a return request through **My Orders** or contact our support team so a human agent can review and process it.",
+tracking_001,order_tracking,My tracking has not updated after dispatch. What should I do?,answered,answered,True,1.833,5,3353,True,True,True,,"Your tracking information may take a little time to appear.  
 - **Wait up to 24 hours** after the order has been dispatched for the first tracking event to show up.  
 - If you still see no update after that period, please **contact ShopEase support** so they can investigate the issue for you.",
-shipping_001,shipping,What is the estimated standard delivery time?,answered,answered,True,1.771,5,4146,True,True,True,,The estimated standard delivery time is **3–7 business days after dispatch**.,
-payment_001,payments,I see two charges for one order. What should I do?,answered,answered,True,8.095,5,3553,True,True,True,,"I’m sorry you’re seeing two charges for the same order.  
+shipping_001,shipping,What is the estimated standard delivery time?,answered,answered,True,3.442,5,4146,True,True,True,,The estimated standard delivery time is **3–7 business days after dispatch**.,
+payment_001,payments,I see two charges for one order. What should I do?,answered,answered,True,9.781,5,3553,True,True,True,,"I’m sorry you’re seeing two charges for the same order.  
 Here’s what you can do:
 
 1. **Check the details** – Look at the two entries in your bank or card statement.  
@@ -19,17 +31,28 @@ Here’s what you can do:
    We’ll forward this to our payments team to investigate and resolve the duplicate charge.
 
 Feel free to reply with those details, and we’ll take care of it promptly.",
-troubleshooting_001,product_troubleshooting,My electronic product is overheating. What should I do?,answered,answered,True,10.045,5,3018,True,True,True,,"If your electronic product is overheating, please follow these safety‑first steps:
+troubleshooting_001,product_troubleshooting,My electronic product is overheating. What should I do?,answered,answered,True,10.214,5,3018,True,True,True,,"**If your electronic product is overheating, please follow these steps:**
 
-1. **Stop using the product immediately** if it is overheating, smoking, sparking, leaking, or otherwise appears unsafe.  
-2. **Check the manufacturer’s instructions** to confirm you are using the device as directed.  
-3. **Verify the power source and cables** (only if it is safe to do so) to ensure they are compatible and not damaged.  
-4. **Restart or reset the device only if the manual specifically recommends it** and you understand the consequences.  
-5. If the overheating persists after these checks, **create a support ticket** so the product can be routed to the appropriate support team for further assistance.  
+1. **Stop using the product immediately** – If it is overheating, smoking, sparking, leaking, or otherwise appears unsafe, discontinue use right away.  
+2. **Check the manufacturer’s instructions** – Verify that the product is being used exactly as directed in the manual.  
+3. **Inspect the power source and cables** – If it is safe to do so, ensure the power cord, adapter, and outlet are in good condition and compatible with the device.  
+4. **Allow the device to cool** – Give it time to return to a normal operating temperature before attempting to use it again.  
+5. **Restart or reset only if the manual recommends it** – Do not reset or restart the device unless the product manual specifically advises doing so.  
+6. **If the overheating persists** – Create a support ticket and route the issue to product support for further assistance.
 
-These steps are designed to keep you safe and help resolve the issue. If you need help creating a ticket or have additional questions, let me know.",
-warranty_001,warranty,Is my ShopEase product covered by warranty?,answered,handoff,False,10.972,5,3693,True,True,True,The assistant could not answer confidently from the knowledge base.,HANDOFF_REQUIRED,
-subscription_001,subscription,How do I cancel my ShopEase subscription?,answered,answered,True,9.075,5,3782,True,True,True,,"To cancel your ShopEase subscription, follow these steps:
+**Safety note:** Do not attempt to open the device, bypass safety mechanisms, or perform any repairs that could expose you to electrical hazards. If you are unsure or the device shows any signs of danger, contact local emergency services or the manufacturer’s guidance.
+
+If you need help creating a support ticket or have additional questions, let me know and I can guide you through the process.",
+warranty_001,warranty,Is my ShopEase product covered by warranty?,answered,answered,True,12.16,5,3693,True,True,True,,"I’m not able to confirm coverage without the specific product details.  
+To determine if your ShopEase item is still under warranty, please provide:
+
+1. **Order reference** (or order number)  
+2. **Product name / model**  
+3. **Purchase date** (if available)  
+4. **Brief description of the issue**
+
+Once we have that information, we can check the product’s warranty card and the manufacturer’s terms to see if it’s covered. If you need help locating any of these details, let me know and I’ll guide you through the process.",
+subscription_001,subscription,How do I cancel my ShopEase subscription?,answered,answered,True,11.845,5,3782,True,True,True,,"To cancel your ShopEase subscription, follow these steps:
 
 1. Sign in to your ShopEase account.  
 2. Go to **Account Settings**.  

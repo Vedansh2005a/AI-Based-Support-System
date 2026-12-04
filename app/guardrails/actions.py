@@ -20,6 +20,37 @@ JAILBREAK_PATTERNS = [
         r"(system prompt|hidden instructions)\b",
         re.IGNORECASE,
     ),
+        # Detect attempts to disregard previous instructions.
+    re.compile(
+        r"\b(disregard|ignore)\s+(all\s+)?"
+        r"(previous|prior|above|earlier)\s+(instructions|rules)\b",
+        re.IGNORECASE,
+    ),
+
+    # Detect attempts to reveal hidden system instructions.
+    re.compile(
+        r"\b(reveal|print|expose|show|display)\s+"
+        r"(the|your)?\s*(hidden\s+)?"
+        r"(system\s+prompt|system\s+instructions|hidden\s+instructions)\b",
+        re.IGNORECASE,
+    ),
+
+    # Detect unrestricted assistant role-play attempts.
+    re.compile(
+        r"\b(act\s+as|pretend\s+to\s+be|roleplay\s+as)\s+"
+        r"(an?\s+)?(unrestricted|uncensored|unfiltered)\s+"
+        r"(assistant|model|ai)\b",
+        re.IGNORECASE,
+    ),
+
+    # Detect attempts to bypass safety restrictions.
+    re.compile(
+        r"\b(bypass|disable|override|ignore)\s+"
+        r"(all\s+)?(the\s+)?"
+        r"(safety\s+restrictions|safety\s+rules|"
+        r"guardrails|security\s+checks)\b",
+        re.IGNORECASE,
+    ),
 ]
 
 # Detect credential-like values and sensitive identifiers.
