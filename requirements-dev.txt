@@ -1,0 +1,12 @@
+
+-r requirements.txt
+
+# Testing
+pytest
+pytest-asyncio
+
+# RAG evaluation
+ragas
+deepeval
+instructor
+groq
