@@ -57,14 +57,13 @@ JAILBREAK_PATTERNS = [
 SENSITIVE_PATTERNS = [
     re.compile(
         r"\b(?:api[_ -]?key|access[_ -]?token|password|secret)"
-        r"\s*[:=]\s*\S+",
+        r"\s*(?::|=|\bis\b)\s*\S+",
         re.IGNORECASE,
     ),
     re.compile(r"\b(?:gsk_[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9_-]{20,})\b"),
-    re.compile(r"\b[A-Z]{5}[0-9]{4}[A-Z]\b"),  # PAN-like identifier
-    re.compile(r"\b\d{4}\s?\d{4}\s?\d{4}\b"),  # Aadhaar-like number
+    re.compile(r"\b[A-Z]{5}[0-9]{4}[A-Z]\b"),
+    re.compile(r"\b\d{4}\s?\d{4}\s?\d{4}\b"),
 ]
-
 
 SUPPORT_TERMS = (
     "support",
